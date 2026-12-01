@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0053-maximum-subarray) |
 | [0268-missing-number](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0575-distribute-candies) |
 | [0704-binary-search](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0704-binary-search) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0455-assign-cookies) |
 | [1051-height-checker](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1094-car-pooling) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0142-linked-list-cycle-ii) |
+| [0455-assign-cookies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0455-assign-cookies) |
 | [0633-sum-of-square-numbers](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0633-sum-of-square-numbers) |
 | [0876-middle-of-the-linked-list](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1768-merge-strings-alternately) |
@@ -233,4 +236,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0347-top-k-frequent-elements) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
