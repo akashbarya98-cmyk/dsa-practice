@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1748-sum-of-unique-elements](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1748-sum-of-unique-elements) |
+| [1833-maximum-ice-cream-bars](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1833-maximum-ice-cream-bars) |
 | [1929-concatenation-of-array](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1991-find-the-middle-index-in-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/2057-smallest-index-with-equal-value) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1094-car-pooling) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1833-maximum-ice-cream-bars](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1833-maximum-ice-cream-bars) |
 ## Counting
 |  |
 | ------- |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1051-height-checker) |
+| [1833-maximum-ice-cream-bars](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1833-maximum-ice-cream-bars) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -245,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0860-lemonade-change) |
+| [1833-maximum-ice-cream-bars](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1833-maximum-ice-cream-bars) |
 ## Quicksort
 |  |
 | ------- |
