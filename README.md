@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/2000-reverse-prefix-of-word) |
 | [2315-count-asterisks](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/2315-count-asterisks) |
 | [2351-first-letter-to-appear-twice](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/2351-first-letter-to-appear-twice) |
+| [3884-first-matching-character-from-both-ends](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2000-reverse-prefix-of-word](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/2000-reverse-prefix-of-word) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
 |  |
 | ------- |
