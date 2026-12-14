@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0049-group-anagrams](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0055-jump-game) |
 | [0217-contains-duplicate](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0217-contains-duplicate) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0049-group-anagrams) |
 | [0138-copy-list-with-random-pointer](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0142-linked-list-cycle-ii) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0412-fizz-buzz) |
@@ -137,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0268-missing-number) |
