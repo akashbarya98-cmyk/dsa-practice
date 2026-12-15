@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0055-jump-game) |
 | [0217-contains-duplicate](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0455-assign-cookies) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [1094-car-pooling](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1094-car-pooling) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 ## Quickselect
 |  |
@@ -288,4 +291,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0258-add-digits) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
