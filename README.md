@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0567-permutation-in-string) |
 | [0575-distribute-candies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0575-distribute-candies) |
 | [0771-jewels-and-stones](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0771-jewels-and-stones) |
 | [0911-online-election](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0911-online-election) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0451-sort-characters-by-frequency) |
+| [0567-permutation-in-string](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1108-defanging-an-ip-address) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0160-intersection-of-two-linked-lists) |
 | [0455-assign-cookies](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0455-assign-cookies) |
+| [0567-permutation-in-string](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0567-permutation-in-string) |
 | [0633-sum-of-square-numbers](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0633-sum-of-square-numbers) |
 | [0876-middle-of-the-linked-list](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1768-merge-strings-alternately) |
@@ -295,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0239-sliding-window-maximum) |
+| [0567-permutation-in-string](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0567-permutation-in-string) |
 ## Monotonic Queue
 |  |
 | ------- |
