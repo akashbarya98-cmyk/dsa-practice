@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0055-jump-game) |
+| [0338-counting-bits](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0338-counting-bits) |
 | [0877-stone-game](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0877-stone-game) |
 ## Binary Search
 |  |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0190-reverse-bits](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0338-counting-bits) |
 | [0461-hamming-distance](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/0461-hamming-distance) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2206-divide-array-into-equal-pairs](https://github.com/akashbarya98-cmyk/dsa-practice/tree/master/2206-divide-array-into-equal-pairs) |
